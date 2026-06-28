@@ -1,0 +1,18 @@
+{
+  "[ignore]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  },
+  "[php]": {
+    // "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+    "editor.tabSize": 4
+  },
+  "[properties]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "intelephense.environment.phpVersion": "7.2.6",
+  "php.suggest.basic": false,
+  "php.validate.executablePath": "D:\\OpenServerPanel\\modules\\PHP-8.2\\PHP\\php",
+  "typescript.tsdk": "./node_modules/typescript/lib"
+}

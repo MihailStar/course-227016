@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "noUncheckedIndexedAccess": false,
+    "removeComments": true
+  },
+  "exclude": ["node_modules"],
+  "extends": [
+    "./node_modules/@tsconfig/node22/tsconfig.json",
+    "./node_modules/@tsconfig/strictest/tsconfig.json"
+  ],
+  "include": ["./**/*.ts"]
+}
